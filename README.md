@@ -5,7 +5,7 @@
 >
 > The Honorlock Proctoring Service plugin (local_honorlockproctoring) works only with Moodle 3.9 to 4.3. Moodle no longer supports those versions, and this plugin will not receive further updates, including security fixes.
 >
-> To keep using Honorlock, switch to the **[Honorlock quiz access plugin (quizaccess_honorlock)](https://marketplace.moodle.com/plugins/quizaccess_honorlock)**, which supports Moodle 4.5 to 5.1. Follow the steps in [Switch to the Honorlock quiz access plugin](#switch-to-the-honorlock-quiz-access-plugin).
+> To keep using Honorlock, switch to the **[Honorlock quiz access plugin (quizaccess_honorlock)](https://marketplace.moodle.com/plugins/quizaccess_honorlock)**. Follow the steps in [Switch to the Honorlock quiz access plugin](#switch-to-the-honorlock-quiz-access-plugin).
 
 ## Switch to the Honorlock quiz access plugin
 
